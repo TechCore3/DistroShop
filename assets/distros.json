@@ -5,9 +5,9 @@
     "description": "A complex distro for intermediates",
     "descriptionfull": "Arch Linux is a lightweight, rolling-release distribution for experienced users who want full control. It ships a minimal base system, so you install only the components you need.",
     "image": "https://cdn.simpleicons.org/archlinux",
-    "downloadlink": "https://archive.archlinux.org/iso/2026.10.01/archlinux-2026.10.01-x86_64.iso",
-    "filename": "archlinux-2026.10.01-x86_64.iso",
-    "sha256": "684ded26c63240ff4a41e8c25ee84ea6da233f557364821f13d12c2b0a9059a5"
+    "downloadlink": "https://archive.archlinux.org/iso/2026.11.01/archlinux-2026.11.01-x86_64.iso",
+    "filename": "archlinux-2026.11.01-x86_64.iso",
+    "sha256": "01bcdcf01af2f7d58f2794899c834770d25c9bfc945bd092b32bb66672a4a216"
   },
   {
     "id": 1,
@@ -25,9 +25,9 @@
     "description": "A friendly, polished distro for beginners",
     "descriptionfull": "Linux Mint is an Ubuntu-based distribution focused on being familiar and easy to use. Its Cinnamon desktop has a traditional layout, and multimedia codecs work out of the box.",
     "image": "https://cdn.simpleicons.org/linuxmint",
-    "downloadlink": "https://mirrors.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso",
-    "filename": "linuxmint-22.3-cinnamon-64bit.iso",
-    "sha256": "a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4"
+    "downloadlink": "https://mirrors.kernel.org/linuxmint/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso",
+    "filename": "linuxmint-22.2-cinnamon-64bit.iso",
+    "sha256": "759c9b5a2ad26eb9844b24f7da1696c705ff5fe07924a749f385f435176c2306"
   },
   {
     "id": 3,
@@ -45,9 +45,9 @@
     "description": "A rock-solid, stable universal operating system",
     "descriptionfull": "Debian is one of the oldest and most influential distributions, known for stability and a strong commitment to free software. This small netinst image downloads the rest of the system during installation, so it needs an internet connection.",
     "image": "https://cdn.simpleicons.org/debian",
-    "downloadlink": "https://cdimage.debian.org/debian-cd/13.7.0/amd64/iso-cd/debian-13.7.0-amd64-netinst.iso",
-    "filename": "debian-13.7.0-amd64-netinst.iso",
-    "sha256": "a7ef94ac2fb9a7fec454552abd629b7cc9d5155c886165a45649f5ce6167e355"
+    "downloadlink": "https://cdimage.debian.org/debian-cd/13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
+    "filename": "debian-13.8.0-amd64-netinst.iso",
+    "sha256": "3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e"
   },
   {
     "id": 5,
@@ -55,9 +55,9 @@
     "description": "A modern distro with cutting-edge software",
     "descriptionfull": "Fedora Workstation is a community distribution sponsored by Red Hat that ships recent software while staying stable. It uses GNOME by default and is a popular choice for developers.",
     "image": "https://cdn.simpleicons.org/fedora",
-    "downloadlink": "https://download.fedoraproject.org/pub/fedora/linux/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso",
-    "filename": "Fedora-Workstation-Live-44-1.7.x86_64.iso",
-    "sha256": "1620295f6a00c27c3208f0c00b8ece4eab1ec69b9002152d97488bf26a426ddf"
+    "downloadlink": "https://download.fedoraproject.org/pub/fedora/linux/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso",
+    "filename": "Fedora-Workstation-Live-45-1.4.x86_64.iso",
+    "sha256": "68338c6bfe4f0d64151f2e47efe9f44a8855ad05b460e56b844fb3fa2c9a3beb"
   },
   {
     "id": 6,
@@ -95,9 +95,9 @@
     "description": "A tiny, security-oriented distro for containers",
     "descriptionfull": "Alpine Linux is built around musl libc and BusyBox, giving it a very small footprint of a few hundred megabytes. It is a favorite base for Docker images, routers and lightweight servers.",
     "image": "https://cdn.simpleicons.org/alpinelinux",
-    "downloadlink": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-standard-3.24.3-x86_64.iso",
-    "filename": "alpine-standard-3.24.3-x86_64.iso",
-    "sha256": "1629ffe7308d4f3d3eeeed3a97d09ad62293f6d37ef3e483a7306077fdac12be"
+    "downloadlink": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-standard-3.24.4-x86_64.iso",
+    "filename": "alpine-standard-3.24.4-x86_64.iso",
+    "sha256": "92e3e4e4c6b8e265a889278de2a633c0f1456ca52820952666ecb395c3d23582"
   },
   {
     "id": 11,
@@ -105,8 +105,8 @@
     "description": "A declarative distro configured with code",
     "descriptionfull": "NixOS lets you describe your entire system in a single configuration file, making setups reproducible and easy to roll back. It is ideal for people who like treating their OS like code.",
     "image": "https://cdn.simpleicons.org/nixos",
-    "downloadlink": "https://releases.nixos.org/nixos/26.05/nixos-26.05.13297.fa1373130d5a/nixos-graphical-26.05.13297.fa1373130d5a-x86_64-linux.iso",
-    "filename": "nixos-graphical-26.05.13297.fa1373130d5a-x86_64-linux.iso",
-    "sha256": "745b0258866e7a93d1ea4ab987a295456dea43047dcdea14ccbfa78e073fafff"
+    "downloadlink": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15439.9aa1957a9779/nixos-graphical-26.05.15439.9aa1957a9779-x86_64-linux.iso",
+    "filename": "nixos-graphical-26.05.15439.9aa1957a9779-x86_64-linux.iso",
+    "sha256": "df843b08817cab983c5264bf928f7656559fd84bf1f5257e6caad25e38e0706b"
   }
 ]
