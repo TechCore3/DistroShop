@@ -5,9 +5,9 @@
     "description": "A complex distro for intermediates",
     "descriptionfull": "Arch Linux is a lightweight, rolling-release distribution for experienced users who want full control. It ships a minimal base system, so you install only the components you need.",
     "image": "https://cdn.simpleicons.org/archlinux",
-    "downloadlink": "https://archive.archlinux.org/iso/2026.11.01/archlinux-2026.11.01-x86_64.iso",
-    "filename": "archlinux-2026.11.01-x86_64.iso",
-    "sha256": "01bcdcf01af2f7d58f2794899c834770d25c9bfc945bd092b32bb66672a4a216"
+    "downloadlink": "https://archive.archlinux.org/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso",
+    "filename": "archlinux-2026.12.01-x86_64.iso",
+    "sha256": "f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468"
   },
   {
     "id": 1,
@@ -25,9 +25,9 @@
     "description": "A friendly, polished distro for beginners",
     "descriptionfull": "Linux Mint is an Ubuntu-based distribution focused on being familiar and easy to use. Its Cinnamon desktop has a traditional layout, and multimedia codecs work out of the box.",
     "image": "https://cdn.simpleicons.org/linuxmint",
-    "downloadlink": "https://mirrors.kernel.org/linuxmint/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso",
-    "filename": "linuxmint-22.2-cinnamon-64bit.iso",
-    "sha256": "759c9b5a2ad26eb9844b24f7da1696c705ff5fe07924a749f385f435176c2306"
+    "downloadlink": "https://mirrors.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso",
+    "filename": "linuxmint-22.3-cinnamon-64bit.iso",
+    "sha256": "a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4"
   },
   {
     "id": 3,
@@ -85,9 +85,9 @@
     "description": "A security-focused distro for penetration testing",
     "descriptionfull": "Kali Linux is a Debian-based distribution packed with hundreds of tools for security research, penetration testing and digital forensics. It is meant for professionals and learners, not as a daily desktop.",
     "image": "https://cdn.simpleicons.org/kalilinux",
-    "downloadlink": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-amd64.iso",
-    "filename": "kali-linux-2026.3-installer-amd64.iso",
-    "sha256": "db9cbed33edb45727d16911813c2434fcd1419585007884153be22a03b30ec2f"
+    "downloadlink": "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-amd64.iso",
+    "filename": "kali-linux-2026.4-installer-amd64.iso",
+    "sha256": "d5adef136e9d94ab207dd4d12418907b839692ceb759516cd2eeb65bef7da56e"
   },
   {
     "id": 9,
@@ -95,9 +95,9 @@
     "description": "A tiny, security-oriented distro for containers",
     "descriptionfull": "Alpine Linux is built around musl libc and BusyBox, giving it a very small footprint of a few hundred megabytes. It is a favorite base for Docker images, routers and lightweight servers.",
     "image": "https://cdn.simpleicons.org/alpinelinux",
-    "downloadlink": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-standard-3.24.4-x86_64.iso",
-    "filename": "alpine-standard-3.24.4-x86_64.iso",
-    "sha256": "92e3e4e4c6b8e265a889278de2a633c0f1456ca52820952666ecb395c3d23582"
+    "downloadlink": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso",
+    "filename": "alpine-standard-3.25.1-x86_64.iso",
+    "sha256": "13057c3b790989a1a37a7543818545152a78d6eb7e90c8cbe7b48e98fc19fbc9"
   },
   {
     "id": 11,
@@ -105,8 +105,8 @@
     "description": "A declarative distro configured with code",
     "descriptionfull": "NixOS lets you describe your entire system in a single configuration file, making setups reproducible and easy to roll back. It is ideal for people who like treating their OS like code.",
     "image": "https://cdn.simpleicons.org/nixos",
-    "downloadlink": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15439.9aa1957a9779/nixos-graphical-26.05.15439.9aa1957a9779-x86_64-linux.iso",
-    "filename": "nixos-graphical-26.05.15439.9aa1957a9779-x86_64-linux.iso",
-    "sha256": "df843b08817cab983c5264bf928f7656559fd84bf1f5257e6caad25e38e0706b"
+    "downloadlink": "https://releases.nixos.org/nixos/26.05/nixos-26.05.16339.2709090f5307/nixos-graphical-26.05.16339.2709090f5307-x86_64-linux.iso",
+    "filename": "nixos-graphical-26.05.16339.2709090f5307-x86_64-linux.iso",
+    "sha256": "3e70c8f3cbcc953849347cbb1d9c19a016febfc3a697a5d6d2a27a62e28f6938"
   }
 ]
